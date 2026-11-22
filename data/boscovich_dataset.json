@@ -1,0 +1,78 @@
+{
+  "dataset": {
+    "description": "Meridian-arc data used by Boscovich (1755): length of one degree of latitude (toises) against 10^4 sin^2(latitude).",
+    "source": "Boscovich and Maire (1755); values as tabulated in Stigler (1986) and Hald (1998).",
+    "units": {
+      "arc_length_toises_per_degree": "toises du Perou per degree of latitude",
+      "sin2_theta_1e4": "10^4 * sin^2(latitude)"
+    },
+    "scaling": "x_scaled = sin2_theta_1e4 / 1000, y_scaled = arc_length_toises_per_degree / 1000",
+    "note_cape_of_good_hope": "Boscovich computed sin^2 with 33 deg 8 min instead of the correct 33 deg 18 min; sin2_theta_1e4 reproduces his value.",
+    "note_laplace_weights": "Laplace weights each observation by the span of its measured arc, in degrees.",
+    "points": [
+      {
+        "label": "A",
+        "location": "Quito (equator)",
+        "latitude_deg": 0,
+        "latitude_min": 0,
+        "latitude_decimal": 0.0,
+        "arc_length_toises_per_degree": 56751,
+        "sin2_theta_1e4": 0.0,
+        "x_scaled": 0.0,
+        "y_scaled": 56.751,
+        "arc_span_degrees_laplace_weight": 3.12
+      },
+      {
+        "label": "B",
+        "location": "Rome",
+        "latitude_deg": 42,
+        "latitude_min": 59,
+        "latitude_decimal": 42.9833,
+        "arc_length_toises_per_degree": 56979,
+        "sin2_theta_1e4": 4648.3,
+        "x_scaled": 4.648,
+        "y_scaled": 56.979,
+        "arc_span_degrees_laplace_weight": 2.16
+      },
+      {
+        "label": "C",
+        "location": "Cape of Good Hope",
+        "latitude_deg": 33,
+        "latitude_min": 18,
+        "latitude_decimal": 33.3,
+        "latitude_used_by_boscovich_deg": 33,
+        "latitude_used_by_boscovich_min": 8,
+        "latitude_used_by_boscovich_decimal": 33.1333,
+        "arc_length_toises_per_degree": 57037,
+        "sin2_theta_1e4": 2987.6,
+        "x_scaled": 2.988,
+        "y_scaled": 57.037,
+        "arc_span_degrees_laplace_weight": 1.22
+      },
+      {
+        "label": "D",
+        "location": "Paris",
+        "latitude_deg": 49,
+        "latitude_min": 23,
+        "latitude_decimal": 49.3833,
+        "arc_length_toises_per_degree": 57074,
+        "sin2_theta_1e4": 5762.1,
+        "x_scaled": 5.762,
+        "y_scaled": 57.074,
+        "arc_span_degrees_laplace_weight": 1.38
+      },
+      {
+        "label": "E",
+        "location": "Lapland",
+        "latitude_deg": 66,
+        "latitude_min": 19,
+        "latitude_decimal": 66.3167,
+        "arc_length_toises_per_degree": 57422,
+        "sin2_theta_1e4": 8386.5,
+        "x_scaled": 8.387,
+        "y_scaled": 57.422,
+        "arc_span_degrees_laplace_weight": 0.96
+      }
+    ]
+  }
+}
